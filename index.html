@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Charles & Leo Leclerc - Cosarca David Cinematic</title>
+
+<style>
+/* ================== FUNDAL CINEMATIC ================== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("poze/fundal.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+    text-align: center;
+    overflow-x: hidden;
+    animation: cinematicFade 3s ease-in-out;
+}
+
+body::before {
+    content: "";
+    position: fixed; top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+@keyframes cinematicFade {
+    0% {opacity:0; transform:scale(1.05);}
+    50%{opacity:0.8; transform:scale(1);}
+    100%{opacity:1; transform:scale(1);}
+}
+
+/* ================== HEADER ================== */
+header {
+    background: rgba(179,0,0,0.9);
+    padding: 50px;
+    animation: headerSlide 2s ease forwards;
+    box-shadow: 0 0 50px #ff0000 inset;
+}
+@keyframes headerSlide {
+    0%{opacity:0; transform:translateY(-100px);}
+    100%{opacity:1; transform:translateY(0);}
+}
+
+header h1 {
+    margin: 0;
+    font-size: 50px;
+    color: #ffcc00;
+    text-shadow: 0 0 20px #ff0000;
+    cursor: pointer;
+    transition: color 0.5s, text-shadow 0.5s;
+}
+header h1:hover {
+    color: rgba(255,0,0,0.7);
+    text-shadow: 0 0 30px rgba(255,0,0,0.7);
+}
+
+header p {
+    font-size: 20px;
+    color: #ffd700;
+}
+
+/* ================== SECȚIUNI ================== */
+section {
+    padding: 50px 30px;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: rgba(0,0,0,0.7);
+    border-radius: 25px;
+    border: 2px solid #ff4d4d;
+    box-shadow: 0 0 50px #ff0000 inset;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    transition: transform 1s, box-shadow 1s;
+    opacity: 0;
+    transform: translateY(80px) rotateX(15deg);
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+}
+
+/* ================== TITLURI ================== */
+h2 {
+    color: #ff4d4d;
+    border-bottom: 3px solid #ffcc00;
+    display: inline-block;
+    padding-bottom: 5px;
+    animation: h2Glow 2s infinite alternate;
+    transition: color 0.5s, text-shadow 0.5s;
+    cursor: pointer;
+}
+h2:hover {
+    color: rgba(255,0,0,0.7);
+    text-shadow: 0 0 20px rgba(255,0,0,0.7);
+}
+@keyframes h2Glow {
+    0%{ text-shadow:0 0 10px #ff4d4d;}
+    100%{ text-shadow:0 0 30px #ffcc00;}
+}
+
+/* ================== TEXT ================== */
+p {
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: justify;
+    color: #ffd700;
+}
+
+/* ================== GALERIE ================== */
+.galerie {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.galerie img {
+    width: 320px;
+    margin: 15px;
+    border-radius: 25px;
+    border: 5px solid #ffcc00;
+    transition: transform 0.5s, box-shadow 0.5s, filter 0.5s;
+    animation: imgPop 1s ease forwards;
+    cursor: pointer;
+}
+
+.galerie img:hover {
+    transform: scale(1.2) rotate(-2deg);
+    box-shadow: 0 0 40px rgba(255,0,0,0.7),0 0 60px #ffcc00;
+    filter: brightness(1.2);
+}
+
+@keyframes imgPop {
+    0% {opacity:0; transform: scale(0.7);}
+    100% {opacity:1; transform: scale(1);}
+}
+
+/* ================== FOOTER ================== */
+footer {
+    background: rgba(0,0,0,0.9);
+    padding: 25px;
+    font-size: 16px;
+    margin-top: 50px;
+    color: #ffd700;
+    box-shadow: 0 0 50px #ffcc00 inset;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Charles & Leo Leclerc</h1>
+    <p>David Cosarca F1</p>
+</header>
+
+<section class="reveal">
+    <h2>Introducere</h2>
+    <p>
+        Charles Leclerc este unul dintre cei mai talentați piloți din Formula 1,
+        cunoscut pentru viteza, inteligența și calmul său pe circuit. Povestea sa
+        este plină de ambiție, muncă și pasiune. 
+    </p>
+    <p>
+        Fratele său mai mare, Leo Leclerc, a avut un rol crucial în viața lui,
+        fiind un sprijin constant și mentor de la început.
+    </p>
+</section>
+
+<section class="reveal">
+    <h2>Charles Leclerc</h2>
+    <p>
+        Născut în Monaco, Charles a început kartingul de mic și a urcat rapid
+        în lumea motorsportului. Determinarea și talentul său l-au propulsat
+        în Formula 1 unde a devenit rapid un favorit al fanilor.
+    </p>
+    <p>
+        Povestea sa continuă cu fiecare cursă și fiecare sezon, fiind un exemplu
+        de disciplină, perseverență și pasiune pentru F1.
+    </p>
+</section>
+
+<section class="reveal">
+    <h2>Galerie Foto – Charles</h2>
+    <div class="galerie">
+        <img src="poze/poza3.jpg" alt="Charles Leclerc 1">
+        <img src="poze/poza4.jpg" alt="Charles Leclerc 2">
+        <!-- Loc pentru poze suplimentare -->
+    </div>
+</section>
+
+<section class="reveal">
+    <h2>Leo Leclerc</h2>
+    <p>
+        Leo Leclerc, fratele mai mare, a fost mereu un model pentru Charles.
+        Deși nu este la fel de cunoscut publicului, sprijinul său a fost esențial
+        în cariera lui Charles.
+    </p>
+    <p>
+        Leo contribuie la succesul fraților prin sfaturi, motivație și susținere
+        în fiecare moment important.
+    </p>
+</section>
+
+<section class="reveal">
+    <h2>Galerie Foto – Leo</h2>
+    <div class="galerie">
+        <img src="poze/poza1.jpg" alt="Leo Leclerc 1">
+        <img src="poze/poza2.jpg" alt="Leo Leclerc 2">
+        <!-- Loc pentru poze suplimentare -->
+    </div>
+</section>
+
+<section class="reveal">
+    <h2>Concluzie</h2>
+    <p>
+        Povestea fraților Leclerc este despre ambiție, familie și pasiune pentru
+        Formula 1. Charles strălucește pe circuite, dar sprijinul lui Leo este
+        secretul succesului său.
+    </p>
+</section>
+
+<footer>
+    ©️ 2026 – Proiect realizat de Cosarca David, clasa a IX-a A
+</footer>
+
+<script>
+// ================== ANIMAȚIE SECȚIUNI LA SCROLL ==================
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+    for(let i=0;i<reveals.length;i++){
+        const windowHeight=window.innerHeight;
+        const elementTop=reveals[i].getBoundingClientRect().top;
+        const revealPoint=150;
+        if(elementTop<windowHeight-revealPoint){
+            reveals[i].classList.add('visible');
+        }
+    }
+});
+</script>
+
+</body>
+</html>
